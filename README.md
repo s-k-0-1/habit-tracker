@@ -10,6 +10,16 @@ A habit, goal and study tracker that runs from a single HTML file. No install, n
 - **Month, Year and Stats:** a monthly grid, a yearly heatmap, streaks and charts
 - **Notes and Settings:** past notes, habits, targets, backup and restore
 
+## Versions
+
+| Version | File | What's in it |
+| --- | --- | --- |
+| **v3 (latest)** | [Exam-Goal-Habit-Tracker.html](Exam-Goal-Habit-Tracker.html) | Habits, goal boards and a study plan |
+| v2 | [Habit-Goal-Tracker-2026-Glass.html](old-versions/v2/Habit-Goal-Tracker-2026-Glass.html) | Habits and goal boards, glass design |
+| v1 | [Habit-Tracker-2026.html](old-versions/v1/Habit-Tracker-2026.html) | Habits only |
+
+To download one, open its link and click the **Download raw file** button.
+
 ## Getting started
 
 1. Download `Exam-Goal-Habit-Tracker.html` and open it in a browser (Chrome or Edge for the linked-file backup).
