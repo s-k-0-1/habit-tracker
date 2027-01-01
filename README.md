@@ -1,16 +1,18 @@
-# Habit Tracker
+# Exam Goal & Habit Tracker
 
-Habit and goal trackers that run from a single HTML file. No install, no account, no server: open a file in your browser and start ticking.
+A habit, goal and study tracker that runs from a single HTML file. No install, no account, no server: open `Exam-Goal-Habit-Tracker.html` in your browser and start ticking.
 
-| File | What it does |
-| --- | --- |
-| `Habit-Tracker-2026.html` | Daily habits with month, year, stats and notes views |
-| `Habit-Goal-Tracker-2026-Glass.html` | The same tracker with a glass design and 9×9 goal boards |
-| `Exam-Goal-Habit-Tracker.html` | Habits, goal boards and a chapter-by-chapter study plan |
+## What's inside
+
+- **Today:** tick off habits, set a mood and write a note
+- **Goal Matrix:** 9×9 boards that split a goal into 8 areas and 64 actions
+- **Study Plan:** a roadmap and chapter checklist, with a sample electronics syllabus
+- **Month, Year and Stats:** a monthly grid, a yearly heatmap, streaks and charts
+- **Notes and Settings:** past notes, habits, targets, backup and restore
 
 ## Getting started
 
-1. Download the file you want and open it in a browser (Chrome or Edge for the linked-file backup).
+1. Download `Exam-Goal-Habit-Tracker.html` and open it in a browser (Chrome or Edge for the linked-file backup).
 2. Set your name and habits in **Settings**.
 3. Choose **Settings → Reset everything** to clear the sample ticks and notes.
 
